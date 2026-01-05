@@ -1,7 +1,1 @@
-# Ignore everything
-*
-!*/
-
-# But don't ignore the egco344 folder
-!egco344/
-!.gitignore
+node_modules/
